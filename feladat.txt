@@ -1,0 +1,1 @@
+Legyen lehetőség egy beviteli mező adatát elmenteni a localStorage-ba
